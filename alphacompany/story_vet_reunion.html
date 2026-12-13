@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Company - Stories (Vet Reunion)</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="mobile-header">
+    <a href="index.html" class="mobile-brand">
+      <img src="images/lion_patch.jpg" alt="Black Lions Patch">
+      <span>Alpha Company</span>
+    </a>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+  </header>
+
+  <div class="site-shell">
+    <aside class="sidebar" data-sidebar>
+      <div>
+        <div class="brand">
+          <img src="images/lion_patch.jpg" alt="2nd Battalion, 28th Infantry Black Lions Patch" class="brand-patch">
+          <h1 class="brand-title">Alpha Company</h1>
+          <p class="brand-subtitle">1st Infantry Division</p>
+        </div>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="stories.html" class="active">Stories</a></li>
+            <li><a href="pictures.html">Pictures</a></li>
+            <li><a href="platoons.html">Platoons</a></li>
+            <li><a href="memorials.html">Memorials</a></li>
+            <!-- <li><a href="reunions.html">Reunions</a></li> -->
+          </ul>
+        </nav>
+      </div>
+      <div class="sidebar-footer">
+        <img src="images/big_red_one_patch.jpg" alt="1st Infantry Division Big Red One Patch" class="bro-patch">
+        <span class="sidebar-footer-caption">Big Red One &bull; Duty First</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="container">
+        <div class="page-header">
+          <p class="page-eyebrow">Stories</p>
+          <h1 class="page-title">Vet Reunion</h1>
+        </div>
+
+        <nav class="subnav" aria-label="Story navigation">
+          <a href="story_miller.html">Lt. Gary Miller</a>
+          <a href="story_newsweek.html">NewsWeek Article</a>
+          <a href="story_rag1.html">Robert A Gruen</a>
+          <a href="story_rc.html">Rich Carpenter</a>
+          <a href="story_rs.html">Richard Smith</a>
+          <a href="story_vet_reunion.html" class="active">Vet Reunion</a>
+        </nav>
+
+        <article class="article-card" style="text-align: center;">
+          <p class="page-lead" style="margin: 0 auto 1.25rem;">Click the clipping to view full size.</p>
+          <div class="clip-frame">
+            <img src="images/news_clip_vet_reunion.jpg" alt="Newspaper clipping about Alpha Company Vet Reunion" data-gallery-item data-full-src="images/news_clip_vet_reunion.jpg" data-caption="Vet Reunion">
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" data-lightbox-img src="" alt="">
+      <div class="lightbox-caption" data-lightbox-caption></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
