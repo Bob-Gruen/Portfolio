@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samurai Cinema Archive — Curated Japanese Samurai Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-kicker">
+        <span>⚔</span>
+        <span>Curated Japanese Cinema Collection</span>
+      </div>
+      <h1 class="hero-title">Samurai <span>Cinema</span> Archive</h1>
+      <p class="hero-subtitle">
+        A personal collection of over 120 classic and modern Japanese samurai films and historical dramas — from Kurosawa masterpieces to epic Sengoku sagas.
+      </p>
+      <div class="stats-bar">
+        <div class="stat-pill">Total Titles: <strong id="statTotal">122</strong></div>
+        <div class="stat-pill">Watched: <strong id="statWatched">96</strong></div>
+        <div class="stat-pill">Average Rating: <strong id="statAvg">3.93 / 5</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Prominent Ronin Ink Studio Ad -->
+    <section class="ad-section" aria-label="Featured Shop">
+      <div class="ronin-ad">
+        <span class="ronin-ad-badge">Featured Studio</span>
+        <div class="ronin-ad-emblem" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="26" stroke="#d4af37" stroke-width="2.2" />
+            <path d="M18 46L46 18" stroke="#e02433" stroke-width="4" stroke-linecap="round" />
+            <path d="M22 20C28 24 38 34 44 42" stroke="#f4efe6" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="32" cy="32" r="5" fill="#d4af37" />
+          </svg>
+        </div>
+        <div class="ronin-ad-copy">
+          <h2>Bring Samurai Art to Life at <span>Ronin Ink Studio</span></h2>
+          <p>
+            Love the bold aesthetic of classic samurai cinema? Explore our digital design shop for crisp, print-ready artwork crafted for t-shirts, hoodies, and custom apparel.
+          </p>
+          <div class="ronin-ad-perks">
+            <span>✓ Instant Digital Downloads</span>
+            <span>✓ High-Res Print Ready</span>
+            <span>✓ T-Shirts &amp; Hoodies</span>
+          </div>
+        </div>
+        <a
+          class="ronin-ad-cta"
+          href="https://ronininkstudio.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Shop Ronin Ink Studio</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Search & Filter Controls -->
+    <section class="controls-bar" aria-label="Filter and sort movies">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search by movie title, actor, or year..."
+          aria-label="Search movies"
+        />
+      </div>
+      <div class="filter-group">
+        <select id="watchedFilter" class="filter-select" aria-label="Filter by watched status">
+          <option value="all">All Statuses</option>
+          <option value="yes">Watched Only</option>
+          <option value="no">Watchlist / Unwatched</option>
+        </select>
+        <select id="sortSelect" class="filter-select" aria-label="Sort movies">
+          <option value="default">Sort: Year (Newest First)</option>
+          <option value="year-asc">Sort: Year (Oldest First)</option>
+          <option value="rating-desc">Sort: Highest Rated</option>
+          <option value="title-asc">Sort: Title (A–Z)</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="list-meta">
+      <div id="resultsSummary">Loading movies…</div>
+    </div>
+
+    <div id="paginationTop" class="pagination" aria-label="Pagination top"></div>
+
+    <section id="movieGrid" class="movie-grid" aria-label="Movie list"></section>
+
+    <div id="paginationBottom" class="pagination" aria-label="Pagination bottom"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Samurai Cinema Archive &middot; Digital Apparel Designs by
+        <a href="https://ronininkstudio.com" target="_blank" rel="noopener noreferrer">Ronin Ink Studio</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="movies-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
