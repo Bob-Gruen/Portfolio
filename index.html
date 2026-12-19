@@ -1,119 +1,541 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="crt-desktop" lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Samurai Cinema Archive — Curated Japanese Samurai Movies</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Bob Gruen – Senior Software Developer</title>
+	<style>
+		*,:after,:before{box-sizing:border-box}
+		:focus{outline:0}
+		::-moz-selection{text-shadow:none;background-color:#b8d0d4;color:#010101}
+		::selection{text-shadow:none;background-color:#b8d0d4;color:#010101}
+		html{height:100%;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+		body{font-family:'Armata',sans-serif;font-size:14px;line-height:20px;letter-spacing:1px;text-align:justify;padding:0;margin:0;min-height:100%;position:relative;color:#010101;background-color:#f3f3f3}
+		aside,footer,header,section{display:block}
+		a{color:inherit;cursor:pointer;background-color:transparent;word-wrap:break-word;overflow-wrap:break-word;-ms-word-break:break-all;word-break:break-word;-ms-hyphens:auto;-webkit-hyphens:auto;hyphens:auto;-webkit-tap-highlight-color:transparent;text-decoration:none;transition:all .2s ease-out}
+		a:hover{text-decoration:none}
+		h2,h3{font-family:'Aldrich',sans-serif;color:inherit;font-weight:700;line-height:1.1;margin-bottom:22px}
+		h2:first-child,h3:first-child{margin-top:0}
+		h2{font-size:24px;margin-top:39.6px}
+		h3{font-size:20px;margin-top:30.8px}
+		p{margin:0 0 22px}
+		strong{font-weight:700}
+		em{font-style:italic}
+		blockquote{position:relative;font-size:2em;line-height:1.2em;padding:1.1em 1.9em;border-width:1px;border-style:solid;border-radius:7px;width:100%;max-width:470px;margin:0 auto 22px}
+		blockquote p:last-child,ul ul{margin-bottom:0}
+		ul{margin:0 0 22px;padding:0 0 0 1.6em;list-style-type:disc}
+		dl{margin-top:0;margin-bottom:22px;font-size:.9em}
+		dt{font-size:.9em;font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+		dd{margin:0 0 .563em}
+		img{max-width:100%;height:auto;vertical-align:middle;border:0;display:inline-block}
+		svg:not(:root){overflow:hidden}
+		@media (min-width:768px){
+			.dl-horizontal dt{float:left;width:100px;overflow:hidden;clear:left}
+			.dl-horizontal dd{margin-left:112px}
+		}
+		.clearfix:before,.clearfix:after,.dl-horizontal dd:before,.dl-horizontal dd:after,.row:before,.row:after{content:" ";display:table}
+		.clearfix:after,.dl-horizontal dd:after,.row:after{clear:both}
+		.row{margin-left:-15px;margin-right:-15px}
+		.col-sm-12,.col-sm-6,.col-xs-4{position:relative;min-height:1px;padding-left:15px;padding-right:15px}
+		@media (min-width:480px){
+			.col-xs-4{float:left;width:33.33333%}
+		}
+		@media (min-width:768px){
+			.col-sm-12,.col-sm-6{float:left}
+			.col-sm-6{width:50%}
+			.col-sm-12{width:100%}
+		}
+		.clear-mrg>:last-child{margin-bottom:0!important}
+		.brd-btm{border-bottom:1px solid transparent}
+		.text-center{text-align:center}
+		.text-upper,.ref-author strong{text-transform:uppercase}
+		.title-lg{font-weight:700;font-size:30px;margin-top:0;margin-bottom:50px}
+		.title-thin{font-size:1.35em;font-weight:400;margin-bottom:1.571em}
+		.text-muted,.ref-author span{color:#757575}
+		@media (max-width:767px){.hidden-xs{display:none!important}}
+		@media (min-width:768px) and (max-width:991px){.hidden-sm{display:none!important}}
+		@-webkit-keyframes FadeIn{0%{opacity:0;-webkit-transform:scale(.1);transform:scale(.1)}100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}}
+		.btn{font-family:'Armata',sans-serif;letter-spacing:.05em;-webkit-appearance:none;text-decoration:none;white-space:nowrap;font-size:15px;font-weight:700;line-height:1.2;text-align:center;vertical-align:middle;padding:8px 25px;display:inline-block;border-radius:35px;background:0 0;border:2px solid transparent;cursor:pointer;box-shadow:transparent 0 0 0;transition:all .5s cubic-bezier(.23,1,.32,1) 0s}
+		.btn:hover{box-shadow:-1px 2px 4px rgba(0,0,0,.25)}
+		.btn-lg{font-size:15px;padding:12px 35px}
+		.btn-secondary{background-color:#041f28;color:#fff}
+		.progress-title{font-size:.85em;line-height:1.2em;display:block;margin-bottom:.7em}
+		.progress-chart{text-align:center;display:inline-block}
+		.progress-chart .progress-title{margin-top:10px}
+		.progress-chart .progress-bar{height:93px;width:93px;margin:0 auto;position:relative}
+		.progress-chart .progress-bar svg{height:100%;display:block}
+		.progress-line{margin-bottom:20px}
+		.progress-line .progress-title{padding-right:3.8em}
+		.progress-line .progress-bar{width:100%;height:5px}
+		.progress-line svg{top:0;left:0;position:absolute;border-radius:5px}
+		.progress-bullets{margin-bottom:1.375em}
+		.progress-bullets .progress-bar{position:relative;line-height:.938em}
+		.progress-bullets .bullet{display:inline-block;vertical-align:middle;width:.938em;height:.938em;border-radius:50%;border-width:1px;border-style:solid;border-color:#b8d0d4}
+		.progress-bullets .bullet.fill{background-color:#b8d0d4}
+		.progress-bullets .progress-text{font-size:.8em;line-height:.938em}
+		.crt-desktop .progress-bullets.crt-animated .bullet{-webkit-animation:FadeIn 250ms linear;animation:FadeIn 250ms linear;-webkit-animation-fill-mode:both;animation-fill-mode:both}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(1){-webkit-animation-delay:0s;animation-delay:0s}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(2){-webkit-animation-delay:50ms;animation-delay:50ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(3){-webkit-animation-delay:.1s;animation-delay:.1s}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(4){-webkit-animation-delay:145ms;animation-delay:145ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(5){-webkit-animation-delay:175ms;animation-delay:175ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(6){-webkit-animation-delay:210ms;animation-delay:210ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(7){-webkit-animation-delay:240ms;animation-delay:240ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(8){-webkit-animation-delay:265ms;animation-delay:265ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(9){-webkit-animation-delay:290ms;animation-delay:290ms}
+		.crt-desktop .progress-bullets.crt-animated .bullet:nth-child(10){-webkit-animation-delay:310ms;animation-delay:310ms}
+		@media (min-width:768px){.progress-bullets .bullet{margin-right:.31em}}
+		.avatar{border-radius:50%}
+		.avatar-195{width:195px;height:250px}
+		.crt-paper,.crt-wrapper{position:relative}
+		.crt-container{width:100%;margin:0 auto}
+		.crt-container-sm{padding-left:20px;padding-right:20px}
+		.crt-paper-layers{margin-top:15px}
+		.crt-paper-layers:first-child{margin-top:0}
+		.crt-desktop .crt-paper-layers.crt-animated{opacity:1;visibility:visible;-webkit-backface-visibility:hidden;backface-visibility:hidden;-webkit-transform:translate(0,0);-ms-transform:translate(0,0);transform:translate(0,0);transition:opacity .3s ease-out .1s,transform .3s ease-out .1s}
+		.crt-paper-cont{padding-top:40px;padding-bottom:40px}
+		#crtFooter,.crt-head-inner,.section.brd-btm{padding-bottom:20px}
+		@media (min-width:992px){
+			.crt-wrapper{padding-left:20px;padding-right:20px}
+			.crt-container{max-width:810px}
+			.crt-container-sm{padding-left:0;padding-right:0}
+			#crtContainer{background-color:transparent!important}
+			.crt-paper-layers{position:relative;z-index:0}
+			.crt-paper,.crt-paper-layers:after,.crt-paper-layers:before{border:1px solid transparent}
+			.crt-paper{z-index:3}
+			.crt-paper-cont{padding-left:20px;padding-right:20px}
+			.crt-nav-on .crt-container-sm{margin-right:56px}
+			.crt-nav-on .crt-container{max-width:866px}
+			.crt-side-box-on .crt-paper-cont{float:left;width:100%}
+			.crt-side-box-on .crt-container-sm{margin-left:310px}
+			.crt-side-box-on .crt-container{max-width:1140px}
+			.crt-side-box-on.crt-nav-on .crt-container{max-width:1196px}
+		}
+		@media (min-width:1200px){
+			.crt-side-box-on .crt-container-sm{margin-left:330px}
+		}
+		@media (min-width:992px){
+			.crt-side-box-on .crt-paper-layers{float:left;width:100%}
+		}
+		.section{margin-bottom:30px}
+		@media (max-width:479px){.section [class^=col-xs-]{margin-bottom:2em}}
+		@media (max-width:767px){.section [class^=col-sm-]{margin-bottom:2em}}
+		@media (min-width:768px){.padd-box-sm{margin-left:8%;margin-right:8%}}
+		@media (min-width:992px){.padd-box-sm{margin-left:12%;margin-right:12%}}
+		@media (min-width:1200px){
+			.padd-box{margin-left:3.4%;margin-right:3.4%}
+			.padd-box .padd-box-sm{margin-left:8.6%;margin-right:8.6%}
+		}
+		#crtBgShape1,#crtBgShape2{top:0;position:fixed;z-index:-1}
+		#crtBgShape1{left:0}
+		#crtBgShape2{top:-100px;right:-100px}
+		#crtBgShape1 polygon{fill:#e1e1e1}
+		#crtBgShape2 polygon{fill:#b8d0d4}
+		#crtHeader{position:relative}
+		.crt-head-inner{position:static;padding-top:20px;border-bottom-width:1px;border-bottom-style:solid}
+		@media (min-width:992px){.crt-head-inner{border:none;background:0 0!important}}
+		#crtFooter{clear:both;padding-top:20px}
+		#crtSideBox{transition:top .3s ease-out}
+		#crtSideBox .widget{padding:20px;margin:0}
+		#crtSideBox .certy_widget_card{padding:0}
+		@media (min-width:992px){
+			#crtSideBoxWrap{width:290px;float:left}
+			#crtSideBox .crt-side-box-1{margin-bottom:30px;box-shadow:-4px 7px 15px 1px rgba(0,0,0,.2)}
+		}
+		.widget{font-size:.875em;margin-bottom:35px}
+		.widget ul{margin:0;padding:0;list-style:none}
+		.certy_widget_card .text-muted{font-size:1.143em}
+		.crt-avatar-state,.crt-card-avatar span{display:inline-block}
+		.text-box{line-height:1.875em}
+		.crt-card{padding:30px 20px 20px;color:#010101;background-color:#b8d0d4}
+		.crt-card-info h2{font-size:1.625em;margin-bottom:.688em}
+		.crt-card-info .text-muted{color:inherit;opacity:.65}
+		.crt-card-avatar{position:relative}
+		.crt-card-avatar+.crt-card-info{margin-top:33px}
+		.crt-avatar-state{cursor:pointer}
+		.ref-box{position:relative;padding-left:70px;padding-bottom:1.875em;margin-bottom:2.5em;min-height:58px;box-sizing:content-box}
+		.ref-avatar{top:0;left:0;position:absolute}
+		.ref-author{padding-top:10px;padding-bottom:5px}
+		.ref-author span,.ref-author strong{display:block;line-height:1.1;font-size:.875em}
+		.ref-author strong{margin-bottom:5px}
+		.ref-info p{font-size:.875em;letter-spacing:1px}
+		.ref-cont{font-size:1em;line-height:1.2em;padding:0;position:relative;border-width:0;width:100%;max-width:100%;margin:25px 0 0}
+		.ref-box-list .ref-box:last-child{border:0;padding-bottom:0}
+		blockquote,.brd-btm,.crt-head-inner,.crt-paper,.crt-paper-layers:after,.crt-paper-layers:before{border-color:#e1e1e1}
+		.crt-head-inner,.crt-side-box-1,#crtContainer,.crt-paper,.crt-paper-layers:after,.crt-paper-layers:before,.crt-side-box-1 #sticky-widget-inner{background-color:#fff}
+		a{color:blue;text-decoration:underline;transition:.4s}
+		a:hover{text-decoration:none;background:#cdfeaa;transition:.4s}
+		a.button:hover{text-decoration:none;background:#b8d0d4;color:black;transition:.4s}
+		li{padding-left:10px;text-align:left}
+	</style>
 </head>
-<body>
-  <header class="hero">
-    <div class="container hero-inner">
-      <div class="hero-kicker">
-        <span>⚔</span>
-        <span>Curated Japanese Cinema Collection</span>
-      </div>
-      <h1 class="hero-title">Samurai <span>Cinema</span> Archive</h1>
-      <p class="hero-subtitle">
-        A personal collection of over 120 classic and modern Japanese samurai films and historical dramas — from Kurosawa masterpieces to epic Sengoku sagas.
-      </p>
-      <div class="stats-bar">
-        <div class="stat-pill">Total Titles: <strong id="statTotal">122</strong></div>
-        <div class="stat-pill">Watched: <strong id="statWatched">96</strong></div>
-        <div class="stat-pill">Average Rating: <strong id="statAvg">3.93 / 5</strong></div>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Prominent Ronin Ink Studio Ad -->
-    <section class="ad-section" aria-label="Featured Shop">
-      <div class="ronin-ad">
-        <span class="ronin-ad-badge">Featured Studio</span>
-        <div class="ronin-ad-emblem" aria-hidden="true">
-          <svg width="46" height="46" viewBox="0 0 64 64" fill="none">
-            <circle cx="32" cy="32" r="26" stroke="#d4af37" stroke-width="2.2" />
-            <path d="M18 46L46 18" stroke="#e02433" stroke-width="4" stroke-linecap="round" />
-            <path d="M22 20C28 24 38 34 44 42" stroke="#f4efe6" stroke-width="2.6" stroke-linecap="round" />
-            <circle cx="32" cy="32" r="5" fill="#d4af37" />
-          </svg>
-        </div>
-        <div class="ronin-ad-copy">
-          <h2>Bring Samurai Art to Life at <span>Ronin Ink Studio</span></h2>
-          <p>
-            Love the bold aesthetic of classic samurai cinema? Explore our digital design shop for crisp, print-ready artwork crafted for t-shirts, hoodies, and custom apparel.
-          </p>
-          <div class="ronin-ad-perks">
-            <span>✓ Instant Digital Downloads</span>
-            <span>✓ High-Res Print Ready</span>
-            <span>✓ T-Shirts &amp; Hoodies</span>
-          </div>
-        </div>
-        <a
-          class="ronin-ad-cta"
-          href="https://ronininkstudio.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span>Shop Ronin Ink Studio</span>
-          <span aria-hidden="true">→</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- Search & Filter Controls -->
-    <section class="controls-bar" aria-label="Filter and sort movies">
-      <div class="search-box">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="8" />
-          <path d="m21 21-4.3-4.3" />
-        </svg>
-        <input
-          type="search"
-          id="searchInput"
-          placeholder="Search by movie title, actor, or year..."
-          aria-label="Search movies"
-        />
-      </div>
-      <div class="filter-group">
-        <select id="watchedFilter" class="filter-select" aria-label="Filter by watched status">
-          <option value="all">All Statuses</option>
-          <option value="yes">Watched Only</option>
-          <option value="no">Watchlist / Unwatched</option>
-        </select>
-        <select id="sortSelect" class="filter-select" aria-label="Sort movies">
-          <option value="default">Sort: Year (Newest First)</option>
-          <option value="year-asc">Sort: Year (Oldest First)</option>
-          <option value="rating-desc">Sort: Highest Rated</option>
-          <option value="title-asc">Sort: Title (A–Z)</option>
-        </select>
-      </div>
-    </section>
-
-    <div class="list-meta">
-      <div id="resultsSummary">Loading movies…</div>
-    </div>
-
-    <div id="paginationTop" class="pagination" aria-label="Pagination top"></div>
-
-    <section id="movieGrid" class="movie-grid" aria-label="Movie list"></section>
-
-    <div id="paginationBottom" class="pagination" aria-label="Pagination bottom"></div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>
-        Samurai Cinema Archive &middot; Digital Apparel Designs by
-        <a href="https://ronininkstudio.com" target="_blank" rel="noopener noreferrer">Ronin Ink Studio</a>
-      </p>
-    </div>
-  </footer>
-
-  <script src="movies-data.js"></script>
-  <script src="app.js"></script>
+<body class="crt-nav-on crt-side-box-on">
+<div class="crt-wrapper">
+	<header id="crtHeader">
+		<div class="crt-head-inner crt-container">
+			<div class="crt-container-sm"></div>
+		</div>
+	</header>
+	<div id="crtContainer" class="crt-container">
+		<div id="crtSideBoxWrap">
+			<div id="crtSideBox" class="clear-mrg">
+				<div class="crt-side-box-1 clear-mrg">
+					<div id="sticky-widget-inner" style="top: auto; left: auto; width: auto; position: static; bottom: auto;">
+						<aside class="widget clearfix certy_widget_card">
+							<div class="crt-card text-center">
+								<div class="crt-card-avatar">
+									<span class="crt-avatar-state">
+										<span><img class="avatar avatar-195" alt="Bob Gruen" src="./images/Bob-Gruen.jpg" srcset="./images/Bob-Gruen.jpg"></span>
+									</span>
+								</div>
+								<div class="crt-card-info clear-mrg">
+									<h2>Bob Gruen</h2>
+									<p class="text-muted" style="margin-bottom:12px;">Senior Software Developer</p>
+								</div>
+							</div>
+						</aside>
+						<aside class="widget clearfix">
+							<div class="text-center">
+								<p><a style="width:240px;" class="btn btn-lg btn-secondary button" target="_blank" href="./PDF/Resume-Robert-Gruen.pdf" rel="noopener noreferrer">DOWNLOAD RESUME</a></p>
+								<p><a style="width:240px;" class="btn btn-lg btn-secondary button" target="_blank" href="https://www.linkedin.com/in/bobgruen/" rel="noopener noreferrer">VISIT LINKEDIN.COM</a></p>
+								<p><a style="width:240px;" class="btn btn-lg btn-secondary button" href="./portfolio.html" rel="noopener noreferrer">PROJECT SHOWCASE</a></p>
+							</div>
+						</aside>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="crt-container-sm">
+			<div class="crt-paper-layers crt-animated">
+				<div class="crt-paper clear-mrg clearfix">
+					<div class="crt-paper-cont clear-mrg">
+						<section id="about" class="section padd-box">
+							<div class="row">
+								<div class="col-sm-12 clear-mrg text-box">
+									<h2 class="title-lg text-upper" style="margin-bottom:20px; text-align:left;">Hi I'm Bob - Welcome To My Portfolio</h2>
+									<p>
+										I am an accomplished <strong>Senior Software Developer / Development 
+										Manager</strong> and for 20+ years I have been transforming ideas 
+										into reality and delivering exceptional results.
+									</p>
+									<p>I have a wide range of experience including:</p>
+									<ul>
+										<li>IoT development</li>
+										<li>
+											AI Implementation & Automation
+											<ul>
+												<li>Implement agents (such as OpeClaw) to automate complex tasks</li>
+												<li>Enable databases to store vector data</li>
+												<li>Generate vector embeddings to support RAG searches</li>
+												<li>Quickly generate portals with rich, application specific functionality</li>
+												<li>Automate complex tasks such as:
+													<ul>
+														<li>scraping vendors for invoices, extracting their 
+														    meta data, and push them to a company portal</li>
+														<li>create intelligent chatbots that are aware of detailed, 
+														    company-related data</li>
+													</ul>
+											</ul>
+										</li>
+										<li>Web development (HTML, CSS, PHP, JavaScript, mySQL, PostgreSQL, Oracle, jQuery, etc.)
+											<ul>
+												<li>Corporate website design, development and management</li>
+												<li>Secure intranet and customer portal development</li>
+												<li>Custom functionality development</li>
+											</ul>
+										</li>
+										<li>UX/UI design</li>
+										<li>
+											Interactive reports, dashboards, visualizations and Business Intelligence development
+											<ul>
+												<li>Predictive Sales Modeling, ROI Reports, Opportunity Pipeline Insights among others</li>
+												<li>Data analysis and processing</li>
+												<li>Experienced with packages such as HighCharts and ChartDirector</li>
+											</ul>
+										</li>
+										<li>Data cleaning, data transformation and feature identification</li>
+										<li>
+											Training of basic AI models
+											<ul>
+												<li>Intermediate experience with neural networks, genetic algorithms and stable diffusion</li>
+												<li>Beginner experience using Python, PyTorch, Tensorflow, Open AI Gym</li>
+											</ul>
+										</li>
+										<li>
+											mySQL, PostgreSQL and Oracle (relational) databases
+											<ul>
+												<li>Writing complex SQL queries</li>
+												<li>Database design and management</li>
+												<li>Replication</li>
+												<li>Import/export of large datasets</li>
+											</ul>
+										</li>
+										<li>Android (Java) development</li>
+										<li>C and C++ development</li>
+										<li>Linux/UNIX Shell scripts</li>
+										<li>Project management</li>
+										<li>Training and documentation</li>
+										<li>Leading and managing technical staff</li>
+										<li>Mentoring junior staff / code reviews</li>
+										<li>Management of localization/translation</li>
+									</ul>
+									<p>My repertoire boasts a diverse range of programming languages and design tools including: 
+										PHP, Python, HTML5, CSS, mySQL, PostgreSQL, JavaScript, jQuery, C, C++, Java/Android, Oracle, Photoshop, the 
+										visualization powerhouses of Highcharts and ChartDirector, and many more. But for me, a well-equipped 
+										toolbox is just the beginning. When a challenge arises that requires an unfamiliar instrument, 
+										I don't attempt to force a square peg into a round hole. Instead, I embrace the opportunity 
+										to expand my skillset and craft the most effective solution.</p>
+									<p>As a hobby, I also create Sengoku Jidai, Samurai and other Japanese designs that can be downloaded and printed onto 
+									shirts and hoodies. You will find them available online here at <a href="https://payhip.com/RoninInk" target="new">RoninInk</a>.</p>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+			<div class="crt-paper-layers crt-animated">
+				<div class="crt-paper clear-mrg clearfix">
+					<div class="crt-paper-cont clear-mrg">
+						<section id="skills" class="section padd-box brd-btm">
+							<div class="row">
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">Contact Information</h3>
+									<dl class="dl-horizontal clear-mrg">
+										<dt class="text-upper">Full Name</dt>
+										<dd>Robert T Gruen</dd>
+										<dt class="text-upper">e-mail</dt>
+										<dd><a href="mailto:bob.gruen@gmail.com">bob.gruen@gmail.com</a></dd>
+										<dt class="text-upper">phone</dt>
+										<dd><a href="tel:+1-513-669-8987">+1.513.669.8987</a></dd>
+									</dl>
+								</div>
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">Languages</h3>
+									<div class="progress-bullets crt-animated" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="10"> <strong class="progress-title">English</strong> <span class="progress-bar"> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> </span> <span class="progress-text text-muted">Native</span> </div>
+									<div class="progress-bullets crt-animated" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="10"> <strong class="progress-title">Japanese</strong> <span class="progress-bar"> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet fill"></span> <span class="bullet"></span> <span class="bullet"></span> <span class="bullet"></span> <span class="bullet"></span> <span class="bullet"></span> </span> <span class="progress-text text-muted">JLPT N4</span> </div>
+								</div>
+							</div>
+						</section>
+						<section id="skills-charts" class="section padd-box brd-btm">
+							<div class="row">
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">Professional Skills</h3>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">PHP</strong>
+										<div class="progress-bar" data-text="95%" data-value="0.95" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 95px, 100px; stroke-dashoffset: 1px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">95%</div>
+										</div>
+									</div>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">JavaScript</strong>
+										<div class="progress-bar" data-text="90%" data-value="0.90" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 90px, 100px; stroke-dashoffset: 5px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">90%</div>
+										</div>
+									</div>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">Relational/Vector Databases</strong>
+										<div class="progress-bar" data-text="85%" data-value="0.85" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 85px, 100px; stroke-dashoffset: 10px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">85%</div>
+										</div>
+									</div>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">jQuery</strong>
+										<div class="progress-bar" data-text="75%" data-value="0.75" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 70px, 100px; stroke-dashoffset: 2px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">75%</div>
+										</div>
+									</div>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">Android / Java</strong>
+										<div class="progress-bar" data-text="65%" data-value="0.65" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 65px, 100px; stroke-dashoffset: 5px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">65%</div>
+										</div>
+									</div>
+									<div class="progress-line crt-animated" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"> <strong class="progress-title">Oracle</strong>
+										<div class="progress-bar" data-text="30%" data-value="0.30" style="position: relative;"><svg viewBox="0 0 100 4" preserveAspectRatio="none" style="width: 100%; height: 100%;">
+											<path d="M 0,2 L 100,2" stroke="rgba(0,0,0,0.07)" stroke-width="4" fill-opacity="0"></path>
+											<path d="M 0,2 L 100,2" stroke="#b8d0d4" stroke-width="4" fill-opacity="0" style="stroke-dasharray: 30px, 100px; stroke-dashoffset: 1px;"></path>
+											</svg>
+											<div class="progress-text" style="top: -25px; right: 0px; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(0px);">30%</div>
+										</div>
+									</div>
+								</div>
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">&nbsp;</h3>
+									<div class="row">
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="95%" data-value="0.95" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 20px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">95%</div>
+												</div>
+												<strong class="progress-title">HTML &amp; CSS</strong>
+											</div>
+										</div>
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="70%" data-value="0.70" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 90px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">70%</div>
+												</div>
+												<strong class="progress-title">JavaScript</strong>
+											</div>
+										</div>
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="80%" data-value="0.80" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 55px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">80%</div>
+												</div>
+												<strong class="progress-title">Photoshop</strong>
+											</div>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="85%" data-value="0.85" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 45px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">85%</div>
+												</div>
+												<strong class="progress-title">PHP</strong>
+											</div>
+										</div>
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="45%" data-value="0.45" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 160px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">45%</div>
+												</div>
+												<strong class="progress-title">Python</strong>
+											</div>
+										</div>
+										<div class="col-xs-4 text-center">
+											<div class="progress-chart crt-animated" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+												<div class="progress-bar" data-text="70%" data-value="0.70" style="position: relative;"><svg viewBox="0 0 100 100" style="display: block; width: 100%;">
+													<path d="M 50,50 m 0,-47.5 a 47.5,47.5 0 1 1 0,95 a 47.5,47.5 0 1 1 0,-95" stroke="#b8d0d4" stroke-width="5" fill-opacity="0" style="stroke-dasharray: 298.493px, 298.493px; stroke-dashoffset: 90px;"></path>
+													</svg>
+													<div class="progress-text" style="top: 50%; left: 50%; color: inherit; position: absolute; margin: 0px; padding: 0px; transform: translate(-50%, -50%);">70%</div>
+												</div>
+												<strong class="progress-title">IoT</strong>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section id="soft-skills" class="section padd-box">
+							<div class="row">
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">Soft Skills</h3>
+									<ul>
+										<li>Passionate and entrepreneurial</li>
+										<li>Innovative and able to think outside the box</li>
+										<li>Excellent listening and comprehension skills</li>
+										<li>Excellent written and oral communication</li>
+										<li>Expert problem solving and debugging skills</li>
+										<li>Excellent time and project management skills</li>
+										<li>Mentor to junior employees</li>
+										<li>Team player and independant worker</li>
+									</ul>
+								</div>
+								<div class="col-sm-6 clear-mrg">
+									<h3 class="title-thin text-muted">Understanding the Client</h3>
+									<p>Communication is key and understanding the client's business and needs are critical. 
+									   I have experience communicating with people at all levels of the organization 
+									   including executives, sales and marketing staff, customer service personnel, 
+									   production and assembly staff, etc.
+									</p>
+									<p>
+									   I listen to people, I ask questions to be sure I understand them, I set 
+									   expectations, I create solutions and I deliver exceptional results.  On schedule.
+									</p>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+			<div class="crt-paper-layers crt-animated">
+				<div class="crt-paper clear-mrg clearfix">
+					<div class="crt-paper-cont clear-mrg">
+						<section id="ref" class="section padd-box">
+							<h2 class="title-lg text-upper" style="margin-bottom:20px;">Recommendations</h2>
+							<div class="ref-box-list padd-box-sm clear-mrg">
+								<div class="ref-box brd-btm">
+									<div class="ref-avatar"><img alt="Scott Gatje" src="images/scott-gatje.jfif" srcset="images/scott-gatje.jfif" class="avatar" width="50" style="margin-top:10px;" /></div>
+									<div class="ref-info">
+										<div class="ref-author"> <strong>Scott Gatje</strong> <span>Chief Operating Officer, Cold Jet</span> </div>
+										<blockquote class="ref-cont clear-mrg">
+											<p><em>
+												"Bob and I have worked together at Cold Jet for many years. I have seen him lead many successful projects, including most recently, 
+												writing Cold Jet's IoT application, database and analytics. He has literally saved the company hundreds of thousands of dollars by 
+												bringing this in-house and creating a system that was far better than the national provider we started with.</em></p>
+											<p><em>Bob is extremely bright, hardworking, positive, and creative. He is a pleasure to work with and is always looking for ways he can be 
+												more valuable to Cold Jet."</em></p>
+										</blockquote>
+									</div>
+								</div>
+								<div class="ref-box brd-btm">
+									<div class="ref-avatar"><img alt="Kavita Bhandari" src="images/kavita-bhandari.jfif" srcset="images/kavita-bhandari.jfif" class="avatar" width="50" style="margin-top:10px;" /></div>
+									<div class="ref-info">
+										<div class="ref-author"><strong>Kavita Bhandari</strong> <span>Director of Human Resources, Cold Jet</span> </div>
+										<blockquote class="ref-cont clear-mrg">
+											<p><em>
+												"Bob and I worked together on a project for the HR department, and the experience was great. Bob is a fantastic team player. He is passionate, 
+												brilliant and is flawless with his results. Bob catches on to another’s thought process and takes the idea to the next level. He shows 
+												exceptional talent, reliability, and dedication and is a pleasure to work with on all projects.</em></p>
+											<p><em>I look forward to working with him on many more projects in the future."</em></p>
+										</blockquote>
+									</div>
+								</div>
+								<div class="ref-box brd-btm">
+									<div class="ref-avatar"><img alt="Tony Sopranzi" src="images/tony-sopranzi.jfif" srcset="images/tony-sopranzi.jfif" class="avatar" width="50" style="margin-top:10px;" /></div>
+									<div class="ref-info">
+										<div class="ref-author"><strong>Tony Sopranzi</strong> <span>Director of Resource Management, Convergys</span> </div>
+										<blockquote class="ref-cont clear-mrg">
+											<p><em>
+												"Bob was matrixed to my Resource Management team to serve as a web-developer, building our Resource Management application. 
+												Bob was our lead developer and web subject matter expert. Without Bob's expertise, without his creative suggestions to solve 
+												our needs, or his fast 'get-it-right-the-first-time-work', we never would have had our application on time and on budget 
+												(and so perfect!). Since Bob was matrixed, he also had a 'day-job' he had to stay sensitive to. He was always clear about his 
+												milestones and never missed even one! Professionalism, skill and commitment to the cause such as Bob's is difficult to find."</em></p>
+										</blockquote>
+									</div>
+								</div>
+								<div>
+									<a href="https://www.linkedin.com/in/bobgruen/details/recommendations/?detailScreenTabIndex=0" target="_blank">See all recommendations on LinkedIn &raquo;</a>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<footer id="crtFooter">
+		<div class="crt-container"></div>
+	</footer>
+	<svg id="crtBgShape1" class="hidden-sm hidden-xs" height="519" width="758">
+		<polygon points="0,455,693,352,173,0,92,0,0,71"></polygon>
+	</svg>
+	<svg id="crtBgShape2" class="hidden-sm hidden-xs" height="536" width="633">
+		<polygon points="0,0,633,0,633,536"></polygon>
+	</svg>
+</div>
 </body>
 </html>
